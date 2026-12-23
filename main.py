@@ -28,4 +28,5 @@ if __name__ == "__main__":
     main()
 
 # Revision 2026-12-23: rechecked the 160-character cap; the
-# paperweight line stays as the punchline.
+# paperweight line stays as the punchline, and the 3:00 PM
+# timestamp keeps it reading as a text, not a speech.
